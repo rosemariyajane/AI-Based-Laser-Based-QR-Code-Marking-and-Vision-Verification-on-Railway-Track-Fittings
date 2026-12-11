@@ -1,0 +1,2 @@
+# AI-Based-Laser-Based-QR-Code-Marking-and-Vision-Verification-on-Railway-Track-Fittings
+This is a computer vision prototype design for QR code detection and verification of the legibility of QR codes on the rail track fitting such as fishplates, rail clips, bolts and nuts. Instead of physically engraving the QR codes using lasers, the QR codes are virtually laser marked by generating the codes on the images of the fittings.
